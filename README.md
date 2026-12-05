@@ -2,13 +2,14 @@
 
 Forward deployed engineer working across full-stack, data and AI. I embed with client teams, learn their systems quickly, and ship production software inside their environment: Angular and React front ends, Java, Node.js, Python and Go services, event-driven integrations, and the LLM, RAG and agent layer on top.
 
-Close to ten years of delivery in banking, insurance, healthcare and enterprise platforms. Based in Toronto.
+Close to ten years of delivery in banking, insurance, hospitality, healthcare and enterprise platforms. Based in Toronto.
 
 ## Selected projects
 
 | Project | What it shows | Stack |
 | --- | --- | --- |
-| [offer-publishing-platform](https://github.com/jayanthvineel14/offer-publishing-platform) | Versioned offers, approval bound to the exact reviewed version, maker-checker, transactional outbox, idempotent sync worker with backoff and dead-lettering | Java 17, Spring Boot, Angular, Go, PostgreSQL |
+| [offer-management-platform](https://github.com/jayanthvineel14/offer-management-platform) | End-to-end offer lifecycle for many product lines: validation, a decisioning engine with eligibility rules, guardrails and offer selection over millions of customers, version-bound approval and reconciled delivery to Marketing Cloud | Java 17, Spring Boot, Angular, Go, PostgreSQL |
+| [event-package-booking](https://github.com/jayanthvineel14/event-package-booking) | Race-weekend packages of viewing passes, hotel, flights and resort extras with traveller eligibility, timed holds that never oversell, and a booking saga with compensation | TypeScript, NestJS, Angular, PostgreSQL |
 | [plan-calculation-engine](https://github.com/jayanthvineel14/plan-calculation-engine) | Eligibility rules, billing-frequency strategies, exact money math, effective-dated rates, golden dataset cross-checked by an independent C++ oracle | Java 17, Spring Boot, C++ |
 | [rag-policy-assistant](https://github.com/jayanthvineel14/rag-policy-assistant) | Hybrid retrieval, access-controlled citations, prompt-injection filtering, abstention, evaluation gate in CI, native C scorer | Python, FastAPI, C |
 | [agentic-content-pipeline](https://github.com/jayanthvineel14/agentic-content-pipeline) | LLM agent with schema-validated output and retries, SEO and accessibility audits, hash-bound human approval, Rust HTML audit gate | Next.js, TypeScript, Rust |
